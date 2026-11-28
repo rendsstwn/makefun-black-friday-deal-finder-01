@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday deals, checked by hand</title>
+<meta name="description" content="Real Black Friday and Cyber Monday deals, each price checked on 28 November 2026 at the store or in a deals source that names the store.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="wordmark">DealHound<span class="wordmark-dot">.</span></p>
+    <p class="masthead-note">Black Friday 2026 · prices checked 28 Nov 2026</p>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <h1 id="hero-title">Black Friday,<br>checked.</h1>
+      <p class="hero-dek">Every deal below was read at its store, or in a deals source that names the store, on 28 November 2026. Sale price, usual price, the maths, and an honest call on whether it is really a deal.</p>
+      <dl class="hero-stats" id="hero-stats">
+        <div><dt>Deals checked</dt><dd id="stat-deals">–</dd></div>
+        <div><dt>Stores</dt><dd id="stat-stores">–</dd></div>
+        <div><dt>New lows</dt><dd id="stat-lows">–</dd></div>
+        <div><dt>Biggest cut</dt><dd id="stat-biggest">–</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="filters" aria-label="Find a deal">
+    <div class="filters-inner">
+      <label class="search-label" for="search">Search
+        <input id="search" type="search" placeholder="Try “AirPods”, “TV”, “Dyson”… " autocomplete="off" aria-label="Search deals by product or store">
+      </label>
+      <label class="field-label" for="category">Category
+        <select id="category">
+          <option value="">All categories</option>
+        </select>
+      </label>
+      <label class="field-label" for="store">Store
+        <select id="store">
+          <option value="">All stores</option>
+        </select>
+      </label>
+      <label class="field-label" for="discount">Discount
+        <select id="discount">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label class="field-label" for="sort">Sort
+        <select id="sort">
+          <option value="best">Best deals first</option>
+          <option value="discount">Biggest discount</option>
+          <option value="saving">Biggest saving ($)</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+        </select>
+      </label>
+    </div>
+    <p class="result-count" id="result-count" aria-live="polite"></p>
+  </section>
+
+  <section class="best" aria-labelledby="best-title">
+    <div class="section-head">
+      <h2 id="best-title">The three to grab first</h2>
+      <p>Highest combined score: depth of cut, size of saving, and how solid the price is.</p>
+    </div>
+    <div class="best-grid" id="best-grid"></div>
+  </section>
+
+  <section class="all" aria-labelledby="all-title">
+    <div class="section-head">
+      <h2 id="all-title">Every deal we checked</h2>
+      <p>Sorted best first. A deal keeps its place only while its price holds.</p>
+    </div>
+    <div class="deal-grid" id="deal-grid"></div>
+    <p class="empty" id="empty" hidden>No deals match that search. Loosen a filter or clear the search box.</p>
+  </section>
+
+  <section class="compare" aria-labelledby="compare-title">
+    <div class="section-head">
+      <h2 id="compare-title">Same product, four stores</h2>
+      <p>Apple AirPods Pro 3 is the same price almost everywhere this weekend. The store that wins is the one you already shop at.</p>
+    </div>
+    <table class="compare-table" id="compare-table">
+      <thead>
+        <tr><th scope="col">Store</th><th scope="col">Sale price</th><th scope="col">Usual price</th><th scope="col">Cut</th><th scope="col">Verdict</th><th scope="col"></th></tr>
+      </thead>
+      <tbody id="compare-body"></tbody>
+    </table>
+  </section>
+
+  <section class="method" aria-labelledby="method-title">
+    <h2 id="method-title">How a deal gets on this page</h2>
+    <ol class="method-steps">
+      <li><strong>Read the price.</strong> At the store’s own page, or in a deals source that names the store and the price. Nothing is listed from memory or from last year.</li>
+      <li><strong>Do the maths.</strong> The discount shown is the sale price against the usual price, worked out and rounded — never the store’s own headline percentage.</li>
+      <li><strong>Call it honestly.</strong> New low means the lowest we have seen it. Strong price means a deep, real cut. Routine means a small or repeat cut. Inflated means the “usual” price was padded to make the cut look bigger.</li>
+      <li><strong>Show the receipt.</strong> Every card names where its price was read and when. Prices move fast on Black Friday weekend — check the price at the store before you pay.</li>
+    </ol>
+    <p class="method-foot">All prices in US dollars, checked 28 November 2026. DealHound is an independent finder and is not affiliated with any store named here.</p>
+  </section>
+</main>
+
+<footer class="colophon">
+  <p>DealHound · Black Friday 2026 · Built 28 November 2026 · Prices checked the same day.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
